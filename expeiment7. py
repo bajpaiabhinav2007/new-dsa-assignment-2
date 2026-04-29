@@ -1,0 +1,38 @@
+
+# Experiment 7: Arrays 1D (Operations + Shifting Cost)
+
+## Aim
+
+# To understand insertion and deletion operations in a *1-D array* and analyze the *shifting cost and time complexity* involved.
+
+## Program (Python)
+
+# python
+arr = [10,20,30,40,50]
+
+pos = 2
+val = 25
+
+arr.insert(pos, val)
+print("Array after insertion:", arr)
+
+del arr[pos]
+print("Array after deletion:", arr)
+
+
+#  Why indexes is big O(1) ?
+
+#  Ans. An index in data structures (like arrays or database indexes) often has time complexity O(1) for access.
+
+# Reason
+
+# O(1) means constant time — the time to access an element does not  depend on the size of the data.
+
+# Why insertion at the start is big(n) ?
+
+# ans. Insertion at the start is  O(n) (Big O of n) because all existing elements must be shifted one position to the right.
+
+# Static vs dynamic array ?
+
+# ans. Static arrays have a fixed size decided at compile time, while dynamic arrays can change their size during runtime. Dynamic arrays are more flexible but may require extra memory reallocation.
+
